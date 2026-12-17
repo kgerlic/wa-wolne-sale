@@ -1,0 +1,73 @@
+
+name: Aktualizuj plany i publikuj stronę
+
+on:
+  schedule:
+    - cron: '17 6,12,17 * * *'
+      timezone: Europe/Warsaw
+  workflow_dispatch:
+    inputs:
+      publish_saved_copy:
+        description: 'Opublikuj zapisaną kopię bez pobierania USOS'
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: wa-pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+
+    steps:
+      - name: Pobierz pliki repozytorium
+        uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+
+      - name: Konfiguruj GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Przygotuj Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+
+      - name: Przygotuj katalog publikacji
+        run: |
+          mkdir -p _site
+          cp index.html _site/plan_zajetosci.html
+          cp plan_sal.json _site/plan_sal.json
+
+      - name: Pobierz bieżące plany z USOS
+        if: ${{ github.event_name != 'workflow_dispatch' || !inputs.publish_saved_copy }}
+        run: python pobierz_plany.py --output-dir _site
+
+      - name: Przygotuj stronę startową
+        run: mv _site/plan_zajetosci.html _site/index.html
+
+      - name: Przygotuj pliki GitHub Pages
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+
+    steps:
+      - name: Opublikuj stronę
+        id: deployment
+        uses: actions/deploy-pages@v4
