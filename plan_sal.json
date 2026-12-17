@@ -1,0 +1,1764 @@
+{
+  "version": 1,
+  "source": "USOSweb Politechniki Śląskiej – plan tygodniowy",
+  "updated_at": "2026-12-17T12:31:49+01:00",
+  "week_start": "2026-12-14",
+  "rooms": [
+    {
+      "sala": "8",
+      "sala_id": "415",
+      "miejsca": 30,
+      "url": "https://usosweb.polsl.pl/kontroler.php?_action=katalog2/jednostki/pokazSale&sala_id=415&plan_format=html",
+      "days": [
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18"
+      ],
+      "events": [
+        {
+          "data": "2026-12-16",
+          "poczatek": "11:30",
+          "koniec": "15:00"
+        },
+        {
+          "data": "2026-12-16",
+          "poczatek": "11:30",
+          "koniec": "15:00"
+        },
+        {
+          "data": "2026-12-18",
+          "poczatek": "13:15",
+          "koniec": "15:30"
+        }
+      ],
+      "error": null
+    },
+    {
+      "sala": "101",
+      "sala_id": "416",
+      "miejsca": 60,
+      "url": "https://usosweb.polsl.pl/kontroler.php?_action=katalog2/jednostki/pokazSale&sala_id=416&plan_format=html",
+      "days": [
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18"
+      ],
+      "events": [
+        {
+          "data": "2026-12-15",
+          "poczatek": "08:15",
+          "koniec": "09:45"
+        },
+        {
+          "data": "2026-12-15",
+          "poczatek": "13:30",
+          "koniec": "17:15"
+        },
+        {
+          "data": "2026-12-16",
+          "poczatek": "08:30",
+          "koniec": "11:30"
+        },
+        {
+          "data": "2026-12-16",
+          "poczatek": "12:00",
+          "koniec": "13:30"
+        },
+        {
+          "data": "2026-12-17",
+          "poczatek": "11:45",
+          "koniec": "13:15"
+        },
+        {
+          "data": "2026-12-17",
+          "poczatek": "15:15",
+          "koniec": "16:45"
+        },
+        {
+          "data": "2026-12-18",
+          "poczatek": "10:00",
+          "koniec": "13:00"
+        }
+      ],
+      "error": null
+    },
+    {
+      "sala": "103",
+      "sala_id": "1805",
+      "miejsca": null,
+      "url": "https://usosweb.polsl.pl/kontroler.php?_action=katalog2/jednostki/pokazSale&sala_id=1805&plan_format=html",
+      "days": [
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18"
+      ],
+      "events": [
+        {
+          "data": "2026-12-15",
+          "poczatek": "13:30",
+          "koniec": "17:15"
+        },
+        {
+          "data": "2026-12-16",
+          "poczatek": "08:30",
+          "koniec": "11:30"
+        },
+        {
+          "data": "2026-12-17",
+          "poczatek": "15:15",
+          "koniec": "19:00"
+        },
+        {
+          "data": "2026-12-18",
+          "poczatek": "08:00",
+          "koniec": "11:45"
+        },
+        {
+          "data": "2026-12-18",
+          "poczatek": "13:15",
+          "koniec": "14:45"
+        }
+      ],
+      "error": null
+    },
+    {
+      "sala": "106",
+      "sala_id": "1474",
+      "miejsca": null,
+      "url": "https://usosweb.polsl.pl/kontroler.php?_action=katalog2/jednostki/pokazSale&sala_id=1474&plan_format=html",
+      "days": [
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18"
+      ],
+      "events": [
+        {
+          "data": "2026-12-15",
+          "poczatek": "08:15",
+          "koniec": "10:30"
+        },
+        {
+          "data": "2026-12-15",
+          "poczatek": "11:15",
+          "koniec": "12:45"
+        },
+        {
+          "data": "2026-12-15",
+          "poczatek": "11:15",
+          "koniec": "12:45"
+        },
+        {
+          "data": "2026-12-15",
+          "poczatek": "13:00",
+          "koniec": "15:15"
+        },
+        {
+          "data": "2026-12-15",
+          "poczatek": "13:00",
+          "koniec": "15:15"
+        },
+        {
+          "data": "2026-12-15",
+          "poczatek": "16:30",
+          "koniec": "18:45"
+        },
+        {
+          "data": "2026-12-15",
+          "poczatek": "16:30",
+          "koniec": "18:45"
+        },
+        {
+          "data": "2026-12-16",
+          "poczatek": "08:15",
+          "koniec": "09:15"
+        },
+        {
+          "data": "2026-12-16",
+          "poczatek": "09:15",
+          "koniec": "10:45"
+        },
+        {
+          "data": "2026-12-16",
+          "poczatek": "09:15",
+          "koniec": "10:45"
+        },
+        {
+          "data": "2026-12-16",
+          "poczatek": "09:15",
+          "koniec": "10:45"
+        },
+        {
+          "data": "2026-12-16",
+          "poczatek": "11:00",
+          "koniec": "12:30"
+        },
+        {
+          "data": "2026-12-16",
+          "poczatek": "12:45",
+          "koniec": "14:00"
+        },
+        {
+          "data": "2026-12-16",
+          "poczatek": "14:45",
+          "koniec": "17:45"
+        },
+        {
+          "data": "2026-12-16",
+          "poczatek": "14:45",
+          "koniec": "17:45"
+        },
+        {
+          "data": "2026-12-17",
+          "poczatek": "08:00",
+          "koniec": "11:00"
+        },
+        {
+          "data": "2026-12-17",
+          "poczatek": "08:00",
+          "koniec": "11:00"
+        },
+        {
+          "data": "2026-12-17",
+          "poczatek": "11:00",
+          "koniec": "14:45"
+        },
+        {
+          "data": "2026-12-17",
+          "poczatek": "11:00",
+          "koniec": "14:45"
+        },
+        {
+          "data": "2026-12-17",
+          "poczatek": "14:45",
+          "koniec": "17:45"
+        },
+        {
+          "data": "2026-12-18",
+          "poczatek": "11:30",
+          "koniec": "13:00"
+        }
+      ],
+      "error": null
+    },
+    {
+      "sala": "107",
+      "sala_id": "1806",
+      "miejsca": null,
+      "url": "https://usosweb.polsl.pl/kontroler.php?_action=katalog2/jednostki/pokazSale&sala_id=1806&plan_format=html",
+      "days": [
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18"
+      ],
+      "events": [
+        {
+          "data": "2026-12-15",
+          "poczatek": "08:15",
+          "koniec": "10:30"
+        },
+        {
+          "data": "2026-12-15",
+          "poczatek": "08:15",
+          "koniec": "10:30"
+        },
+        {
+          "data": "2026-12-15",
+          "poczatek": "08:15",
+          "koniec": "10:30"
+        },
+        {
+          "data": "2026-12-15",
+          "poczatek": "08:15",
+          "koniec": "10:30"
+        },
+        {
+          "data": "2026-12-15",
+          "poczatek": "11:15",
+          "koniec": "12:45"
+        },
+        {
+          "data": "2026-12-15",
+          "poczatek": "16:30",
+          "koniec": "18:45"
+        },
+        {
+          "data": "2026-12-16",
+          "poczatek": "08:15",
+          "koniec": "09:00"
+        },
+        {
+          "data": "2026-12-16",
+          "poczatek": "09:00",
+          "koniec": "13:30"
+        },
+        {
+          "data": "2026-12-16",
+          "poczatek": "09:00",
+          "koniec": "13:30"
+        },
+        {
+          "data": "2026-12-17",
+          "poczatek": "13:45",
+          "koniec": "16:00"
+        },
+        {
+          "data": "2026-12-17",
+          "poczatek": "13:45",
+          "koniec": "16:00"
+        },
+        {
+          "data": "2026-12-18",
+          "poczatek": "09:00",
+          "koniec": "12:45"
+        },
+        {
+          "data": "2026-12-18",
+          "poczatek": "13:45",
+          "koniec": "16:00"
+        }
+      ],
+      "error": null
+    },
+    {
+      "sala": "110",
+      "sala_id": "1473",
+      "miejsca": 40,
+      "url": "https://usosweb.polsl.pl/kontroler.php?_action=katalog2/jednostki/pokazSale&sala_id=1473&plan_format=html",
+      "days": [
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18"
+      ],
+      "events": [],
+      "error": null
+    },
+    {
+      "sala": "201",
+      "sala_id": "417",
+      "miejsca": 60,
+      "url": "https://usosweb.polsl.pl/kontroler.php?_action=katalog2/jednostki/pokazSale&sala_id=417&plan_format=html",
+      "days": [
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18"
+      ],
+      "events": [
+        {
+          "data": "2026-12-15",
+          "poczatek": "12:45",
+          "koniec": "14:15"
+        },
+        {
+          "data": "2026-12-16",
+          "poczatek": "08:30",
+          "koniec": "11:30"
+        },
+        {
+          "data": "2026-12-16",
+          "poczatek": "13:00",
+          "koniec": "14:30"
+        },
+        {
+          "data": "2026-12-16",
+          "poczatek": "15:00",
+          "koniec": "16:30"
+        },
+        {
+          "data": "2026-12-16",
+          "poczatek": "16:30",
+          "koniec": "18:00"
+        },
+        {
+          "data": "2026-12-17",
+          "poczatek": "10:00",
+          "koniec": "11:30"
+        },
+        {
+          "data": "2026-12-17",
+          "poczatek": "15:00",
+          "koniec": "16:30"
+        },
+        {
+          "data": "2026-12-18",
+          "poczatek": "10:45",
+          "koniec": "12:15"
+        },
+        {
+          "data": "2026-12-18",
+          "poczatek": "15:45",
+          "koniec": "18:00"
+        },
+        {
+          "data": "2026-12-18",
+          "poczatek": "18:00",
+          "koniec": "18:30"
+        },
+        {
+          "data": "2026-12-18",
+          "poczatek": "18:00",
+          "koniec": "18:30"
+        }
+      ],
+      "error": null
+    },
+    {
+      "sala": "202",
+      "sala_id": "418",
+      "miejsca": 20,
+      "url": "https://usosweb.polsl.pl/kontroler.php?_action=katalog2/jednostki/pokazSale&sala_id=418&plan_format=html",
+      "days": [
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18"
+      ],
+      "events": [
+        {
+          "data": "2026-12-15",
+          "poczatek": "08:15",
+          "koniec": "09:45"
+        },
+        {
+          "data": "2026-12-15",
+          "poczatek": "10:15",
+          "koniec": "12:30"
+        },
+        {
+          "data": "2026-12-15",
+          "poczatek": "13:45",
+          "koniec": "15:15"
+        },
+        {
+          "data": "2026-12-16",
+          "poczatek": "10:00",
+          "koniec": "11:30"
+        },
+        {
+          "data": "2026-12-16",
+          "poczatek": "12:00",
+          "koniec": "15:30"
+        },
+        {
+          "data": "2026-12-16",
+          "poczatek": "17:30",
+          "koniec": "19:00"
+        },
+        {
+          "data": "2026-12-17",
+          "poczatek": "10:00",
+          "koniec": "11:30"
+        },
+        {
+          "data": "2026-12-17",
+          "poczatek": "11:45",
+          "koniec": "13:15"
+        },
+        {
+          "data": "2026-12-17",
+          "poczatek": "13:30",
+          "koniec": "15:00"
+        },
+        {
+          "data": "2026-12-17",
+          "poczatek": "15:15",
+          "koniec": "19:00"
+        },
+        {
+          "data": "2026-12-17",
+          "poczatek": "16:45",
+          "koniec": "18:15"
+        },
+        {
+          "data": "2026-12-18",
+          "poczatek": "10:00",
+          "koniec": "13:00"
+        },
+        {
+          "data": "2026-12-18",
+          "poczatek": "13:15",
+          "koniec": "16:15"
+        }
+      ],
+      "error": null
+    },
+    {
+      "sala": "203",
+      "sala_id": "419",
+      "miejsca": 20,
+      "url": "https://usosweb.polsl.pl/kontroler.php?_action=katalog2/jednostki/pokazSale&sala_id=419&plan_format=html",
+      "days": [
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18"
+      ],
+      "events": [
+        {
+          "data": "2026-12-15",
+          "poczatek": "10:15",
+          "koniec": "12:30"
+        },
+        {
+          "data": "2026-12-15",
+          "poczatek": "15:15",
+          "koniec": "18:15"
+        },
+        {
+          "data": "2026-12-16",
+          "poczatek": "08:15",
+          "koniec": "09:45"
+        },
+        {
+          "data": "2026-12-16",
+          "poczatek": "08:15",
+          "koniec": "09:45"
+        },
+        {
+          "data": "2026-12-16",
+          "poczatek": "10:00",
+          "koniec": "11:30"
+        },
+        {
+          "data": "2026-12-17",
+          "poczatek": "08:30",
+          "koniec": "11:30"
+        },
+        {
+          "data": "2026-12-17",
+          "poczatek": "11:45",
+          "koniec": "16:15"
+        },
+        {
+          "data": "2026-12-17",
+          "poczatek": "11:45",
+          "koniec": "16:15"
+        },
+        {
+          "data": "2026-12-18",
+          "poczatek": "08:00",
+          "koniec": "11:45"
+        },
+        {
+          "data": "2026-12-18",
+          "poczatek": "11:45",
+          "koniec": "13:15"
+        },
+        {
+          "data": "2026-12-18",
+          "poczatek": "17:15",
+          "koniec": "18:45"
+        },
+        {
+          "data": "2026-12-18",
+          "poczatek": "18:45",
+          "koniec": "20:15"
+        }
+      ],
+      "error": null
+    },
+    {
+      "sala": "209",
+      "sala_id": "1804",
+      "miejsca": null,
+      "url": "https://usosweb.polsl.pl/kontroler.php?_action=katalog2/jednostki/pokazSale&sala_id=1804&plan_format=html",
+      "days": [
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18"
+      ],
+      "events": [
+        {
+          "data": "2026-12-15",
+          "poczatek": "14:15",
+          "koniec": "16:30"
+        },
+        {
+          "data": "2026-12-15",
+          "poczatek": "17:15",
+          "koniec": "19:30"
+        },
+        {
+          "data": "2026-12-16",
+          "poczatek": "08:15",
+          "koniec": "09:45"
+        },
+        {
+          "data": "2026-12-16",
+          "poczatek": "10:15",
+          "koniec": "12:30"
+        },
+        {
+          "data": "2026-12-16",
+          "poczatek": "10:15",
+          "koniec": "12:30"
+        },
+        {
+          "data": "2026-12-16",
+          "poczatek": "13:30",
+          "koniec": "15:00"
+        },
+        {
+          "data": "2026-12-16",
+          "poczatek": "15:00",
+          "koniec": "17:30"
+        },
+        {
+          "data": "2026-12-18",
+          "poczatek": "08:00",
+          "koniec": "10:15"
+        },
+        {
+          "data": "2026-12-18",
+          "poczatek": "12:45",
+          "koniec": "15:00"
+        },
+        {
+          "data": "2026-12-18",
+          "poczatek": "15:00",
+          "koniec": "17:15"
+        }
+      ],
+      "error": null
+    },
+    {
+      "sala": "301",
+      "sala_id": "421",
+      "miejsca": 48,
+      "url": "https://usosweb.polsl.pl/kontroler.php?_action=katalog2/jednostki/pokazSale&sala_id=421&plan_format=html",
+      "days": [
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18"
+      ],
+      "events": [
+        {
+          "data": "2026-12-15",
+          "poczatek": "08:15",
+          "koniec": "09:45"
+        },
+        {
+          "data": "2026-12-15",
+          "poczatek": "10:15",
+          "koniec": "11:45"
+        },
+        {
+          "data": "2026-12-15",
+          "poczatek": "11:45",
+          "koniec": "13:15"
+        },
+        {
+          "data": "2026-12-15",
+          "poczatek": "14:15",
+          "koniec": "17:15"
+        },
+        {
+          "data": "2026-12-16",
+          "poczatek": "08:15",
+          "koniec": "09:45"
+        },
+        {
+          "data": "2026-12-16",
+          "poczatek": "10:00",
+          "koniec": "11:30"
+        },
+        {
+          "data": "2026-12-16",
+          "poczatek": "13:30",
+          "koniec": "15:00"
+        },
+        {
+          "data": "2026-12-17",
+          "poczatek": "08:15",
+          "koniec": "11:15"
+        },
+        {
+          "data": "2026-12-17",
+          "poczatek": "11:45",
+          "koniec": "13:15"
+        },
+        {
+          "data": "2026-12-17",
+          "poczatek": "13:15",
+          "koniec": "14:45"
+        },
+        {
+          "data": "2026-12-17",
+          "poczatek": "15:00",
+          "koniec": "18:00"
+        },
+        {
+          "data": "2026-12-17",
+          "poczatek": "15:00",
+          "koniec": "18:00"
+        },
+        {
+          "data": "2026-12-17",
+          "poczatek": "19:00",
+          "koniec": "20:30"
+        },
+        {
+          "data": "2026-12-18",
+          "poczatek": "10:00",
+          "koniec": "13:00"
+        },
+        {
+          "data": "2026-12-18",
+          "poczatek": "10:00",
+          "koniec": "13:00"
+        },
+        {
+          "data": "2026-12-18",
+          "poczatek": "13:15",
+          "koniec": "14:45"
+        }
+      ],
+      "error": null
+    },
+    {
+      "sala": "302",
+      "sala_id": "422",
+      "miejsca": 32,
+      "url": "https://usosweb.polsl.pl/kontroler.php?_action=katalog2/jednostki/pokazSale&sala_id=422&plan_format=html",
+      "days": [
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18"
+      ],
+      "events": [
+        {
+          "data": "2026-12-14",
+          "poczatek": "11:00",
+          "koniec": "18:30"
+        },
+        {
+          "data": "2026-12-15",
+          "poczatek": "08:00",
+          "koniec": "15:30"
+        },
+        {
+          "data": "2026-12-15",
+          "poczatek": "13:30",
+          "koniec": "16:30"
+        },
+        {
+          "data": "2026-12-16",
+          "poczatek": "10:00",
+          "koniec": "11:30"
+        },
+        {
+          "data": "2026-12-16",
+          "poczatek": "11:30",
+          "koniec": "13:00"
+        },
+        {
+          "data": "2026-12-16",
+          "poczatek": "13:15",
+          "koniec": "14:45"
+        },
+        {
+          "data": "2026-12-16",
+          "poczatek": "15:15",
+          "koniec": "16:45"
+        },
+        {
+          "data": "2026-12-17",
+          "poczatek": "13:45",
+          "koniec": "15:15"
+        },
+        {
+          "data": "2026-12-17",
+          "poczatek": "16:45",
+          "koniec": "18:15"
+        },
+        {
+          "data": "2026-12-18",
+          "poczatek": "10:00",
+          "koniec": "13:00"
+        }
+      ],
+      "error": null
+    },
+    {
+      "sala": "305",
+      "sala_id": "423",
+      "miejsca": 36,
+      "url": "https://usosweb.polsl.pl/kontroler.php?_action=katalog2/jednostki/pokazSale&sala_id=423&plan_format=html",
+      "days": [
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18"
+      ],
+      "events": [
+        {
+          "data": "2026-12-15",
+          "poczatek": "13:30",
+          "koniec": "16:30"
+        },
+        {
+          "data": "2026-12-16",
+          "poczatek": "13:00",
+          "koniec": "16:00"
+        },
+        {
+          "data": "2026-12-17",
+          "poczatek": "08:15",
+          "koniec": "09:45"
+        },
+        {
+          "data": "2026-12-17",
+          "poczatek": "13:30",
+          "koniec": "17:15"
+        },
+        {
+          "data": "2026-12-17",
+          "poczatek": "13:30",
+          "koniec": "17:15"
+        },
+        {
+          "data": "2026-12-17",
+          "poczatek": "17:15",
+          "koniec": "18:45"
+        },
+        {
+          "data": "2026-12-18",
+          "poczatek": "08:00",
+          "koniec": "09:30"
+        },
+        {
+          "data": "2026-12-18",
+          "poczatek": "10:00",
+          "koniec": "13:00"
+        },
+        {
+          "data": "2026-12-18",
+          "poczatek": "10:00",
+          "koniec": "13:00"
+        }
+      ],
+      "error": null
+    },
+    {
+      "sala": "308",
+      "sala_id": "424",
+      "miejsca": 30,
+      "url": "https://usosweb.polsl.pl/kontroler.php?_action=katalog2/jednostki/pokazSale&sala_id=424&plan_format=html",
+      "days": [
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18"
+      ],
+      "events": [
+        {
+          "data": "2026-12-15",
+          "poczatek": "13:45",
+          "koniec": "15:15"
+        },
+        {
+          "data": "2026-12-15",
+          "poczatek": "15:15",
+          "koniec": "16:45"
+        },
+        {
+          "data": "2026-12-16",
+          "poczatek": "13:30",
+          "koniec": "15:00"
+        },
+        {
+          "data": "2026-12-16",
+          "poczatek": "14:45",
+          "koniec": "17:00"
+        },
+        {
+          "data": "2026-12-18",
+          "poczatek": "10:30",
+          "koniec": "12:45"
+        },
+        {
+          "data": "2026-12-18",
+          "poczatek": "13:15",
+          "koniec": "15:30"
+        },
+        {
+          "data": "2026-12-18",
+          "poczatek": "15:30",
+          "koniec": "17:45"
+        }
+      ],
+      "error": null
+    },
+    {
+      "sala": "401",
+      "sala_id": "426",
+      "miejsca": 48,
+      "url": "https://usosweb.polsl.pl/kontroler.php?_action=katalog2/jednostki/pokazSale&sala_id=426&plan_format=html",
+      "days": [
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18"
+      ],
+      "events": [
+        {
+          "data": "2026-12-15",
+          "poczatek": "10:15",
+          "koniec": "11:30"
+        },
+        {
+          "data": "2026-12-15",
+          "poczatek": "11:00",
+          "koniec": "12:30"
+        },
+        {
+          "data": "2026-12-15",
+          "poczatek": "13:00",
+          "koniec": "15:15"
+        },
+        {
+          "data": "2026-12-16",
+          "poczatek": "10:00",
+          "koniec": "11:30"
+        },
+        {
+          "data": "2026-12-16",
+          "poczatek": "13:00",
+          "koniec": "16:00"
+        },
+        {
+          "data": "2026-12-16",
+          "poczatek": "16:00",
+          "koniec": "18:15"
+        },
+        {
+          "data": "2026-12-16",
+          "poczatek": "17:30",
+          "koniec": "19:00"
+        },
+        {
+          "data": "2026-12-17",
+          "poczatek": "08:15",
+          "koniec": "09:45"
+        },
+        {
+          "data": "2026-12-17",
+          "poczatek": "10:00",
+          "koniec": "11:30"
+        },
+        {
+          "data": "2026-12-17",
+          "poczatek": "11:45",
+          "koniec": "16:15"
+        },
+        {
+          "data": "2026-12-17",
+          "poczatek": "11:45",
+          "koniec": "16:15"
+        },
+        {
+          "data": "2026-12-17",
+          "poczatek": "11:45",
+          "koniec": "16:15"
+        },
+        {
+          "data": "2026-12-18",
+          "poczatek": "08:00",
+          "koniec": "11:45"
+        },
+        {
+          "data": "2026-12-18",
+          "poczatek": "15:15",
+          "koniec": "16:45"
+        }
+      ],
+      "error": null
+    },
+    {
+      "sala": "402",
+      "sala_id": "427",
+      "miejsca": 100,
+      "url": "https://usosweb.polsl.pl/kontroler.php?_action=katalog2/jednostki/pokazSale&sala_id=427&plan_format=html",
+      "days": [
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18"
+      ],
+      "events": [
+        {
+          "data": "2026-12-14",
+          "poczatek": "09:00",
+          "koniec": "12:45"
+        },
+        {
+          "data": "2026-12-15",
+          "poczatek": "08:30",
+          "koniec": "10:00"
+        },
+        {
+          "data": "2026-12-15",
+          "poczatek": "10:00",
+          "koniec": "11:30"
+        },
+        {
+          "data": "2026-12-16",
+          "poczatek": "11:45",
+          "koniec": "13:15"
+        },
+        {
+          "data": "2026-12-17",
+          "poczatek": "08:15",
+          "koniec": "09:45"
+        },
+        {
+          "data": "2026-12-17",
+          "poczatek": "10:00",
+          "koniec": "11:30"
+        },
+        {
+          "data": "2026-12-17",
+          "poczatek": "11:45",
+          "koniec": "13:15"
+        },
+        {
+          "data": "2026-12-17",
+          "poczatek": "16:15",
+          "koniec": "17:00"
+        },
+        {
+          "data": "2026-12-17",
+          "poczatek": "16:15",
+          "koniec": "17:00"
+        },
+        {
+          "data": "2026-12-17",
+          "poczatek": "17:00",
+          "koniec": "17:45"
+        },
+        {
+          "data": "2026-12-17",
+          "poczatek": "17:00",
+          "koniec": "17:45"
+        },
+        {
+          "data": "2026-12-17",
+          "poczatek": "17:45",
+          "koniec": "18:30"
+        },
+        {
+          "data": "2026-12-18",
+          "poczatek": "08:15",
+          "koniec": "09:45"
+        },
+        {
+          "data": "2026-12-18",
+          "poczatek": "10:15",
+          "koniec": "11:45"
+        },
+        {
+          "data": "2026-12-18",
+          "poczatek": "17:15",
+          "koniec": "17:45"
+        },
+        {
+          "data": "2026-12-18",
+          "poczatek": "18:30",
+          "koniec": "19:00"
+        },
+        {
+          "data": "2026-12-18",
+          "poczatek": "19:00",
+          "koniec": "19:30"
+        }
+      ],
+      "error": null
+    },
+    {
+      "sala": "403",
+      "sala_id": "428",
+      "miejsca": 32,
+      "url": "https://usosweb.polsl.pl/kontroler.php?_action=katalog2/jednostki/pokazSale&sala_id=428&plan_format=html",
+      "days": [
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18"
+      ],
+      "events": [
+        {
+          "data": "2026-12-15",
+          "poczatek": "12:00",
+          "koniec": "13:30"
+        },
+        {
+          "data": "2026-12-15",
+          "poczatek": "13:45",
+          "koniec": "15:15"
+        },
+        {
+          "data": "2026-12-15",
+          "poczatek": "17:15",
+          "koniec": "18:45"
+        },
+        {
+          "data": "2026-12-16",
+          "poczatek": "09:45",
+          "koniec": "12:45"
+        },
+        {
+          "data": "2026-12-16",
+          "poczatek": "13:30",
+          "koniec": "17:15"
+        },
+        {
+          "data": "2026-12-16",
+          "poczatek": "13:30",
+          "koniec": "17:15"
+        },
+        {
+          "data": "2026-12-16",
+          "poczatek": "17:30",
+          "koniec": "19:00"
+        },
+        {
+          "data": "2026-12-17",
+          "poczatek": "08:30",
+          "koniec": "10:00"
+        },
+        {
+          "data": "2026-12-17",
+          "poczatek": "11:15",
+          "koniec": "13:30"
+        },
+        {
+          "data": "2026-12-17",
+          "poczatek": "11:15",
+          "koniec": "13:30"
+        },
+        {
+          "data": "2026-12-17",
+          "poczatek": "11:15",
+          "koniec": "13:30"
+        },
+        {
+          "data": "2026-12-17",
+          "poczatek": "13:30",
+          "koniec": "15:00"
+        },
+        {
+          "data": "2026-12-17",
+          "poczatek": "15:15",
+          "koniec": "19:00"
+        },
+        {
+          "data": "2026-12-18",
+          "poczatek": "08:15",
+          "koniec": "11:15"
+        },
+        {
+          "data": "2026-12-18",
+          "poczatek": "08:15",
+          "koniec": "11:15"
+        },
+        {
+          "data": "2026-12-18",
+          "poczatek": "15:00",
+          "koniec": "16:30"
+        },
+        {
+          "data": "2026-12-18",
+          "poczatek": "17:00",
+          "koniec": "20:45"
+        }
+      ],
+      "error": null
+    },
+    {
+      "sala": "406",
+      "sala_id": "429",
+      "miejsca": 48,
+      "url": "https://usosweb.polsl.pl/kontroler.php?_action=katalog2/jednostki/pokazSale&sala_id=429&plan_format=html",
+      "days": [
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18"
+      ],
+      "events": [
+        {
+          "data": "2026-12-15",
+          "poczatek": "14:15",
+          "koniec": "16:30"
+        },
+        {
+          "data": "2026-12-16",
+          "poczatek": "09:00",
+          "koniec": "11:15"
+        },
+        {
+          "data": "2026-12-16",
+          "poczatek": "15:00",
+          "koniec": "17:30"
+        }
+      ],
+      "error": null
+    },
+    {
+      "sala": "502",
+      "sala_id": "430",
+      "miejsca": 48,
+      "url": "https://usosweb.polsl.pl/kontroler.php?_action=katalog2/jednostki/pokazSale&sala_id=430&plan_format=html",
+      "days": [
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18"
+      ],
+      "events": [
+        {
+          "data": "2026-12-15",
+          "poczatek": "09:45",
+          "koniec": "11:15"
+        },
+        {
+          "data": "2026-12-15",
+          "poczatek": "12:00",
+          "koniec": "13:30"
+        },
+        {
+          "data": "2026-12-15",
+          "poczatek": "13:30",
+          "koniec": "17:15"
+        },
+        {
+          "data": "2026-12-15",
+          "poczatek": "13:30",
+          "koniec": "17:15"
+        },
+        {
+          "data": "2026-12-15",
+          "poczatek": "13:30",
+          "koniec": "17:15"
+        },
+        {
+          "data": "2026-12-15",
+          "poczatek": "17:15",
+          "koniec": "18:45"
+        },
+        {
+          "data": "2026-12-16",
+          "poczatek": "08:15",
+          "koniec": "09:00"
+        },
+        {
+          "data": "2026-12-16",
+          "poczatek": "08:15",
+          "koniec": "09:00"
+        },
+        {
+          "data": "2026-12-16",
+          "poczatek": "09:00",
+          "koniec": "13:30"
+        },
+        {
+          "data": "2026-12-16",
+          "poczatek": "09:00",
+          "koniec": "13:30"
+        },
+        {
+          "data": "2026-12-16",
+          "poczatek": "09:00",
+          "koniec": "13:30"
+        },
+        {
+          "data": "2026-12-16",
+          "poczatek": "13:30",
+          "koniec": "17:15"
+        },
+        {
+          "data": "2026-12-16",
+          "poczatek": "13:30",
+          "koniec": "17:15"
+        },
+        {
+          "data": "2026-12-16",
+          "poczatek": "17:30",
+          "koniec": "19:00"
+        },
+        {
+          "data": "2026-12-17",
+          "poczatek": "08:45",
+          "koniec": "11:45"
+        },
+        {
+          "data": "2026-12-17",
+          "poczatek": "08:45",
+          "koniec": "11:45"
+        },
+        {
+          "data": "2026-12-17",
+          "poczatek": "08:45",
+          "koniec": "11:45"
+        },
+        {
+          "data": "2026-12-17",
+          "poczatek": "13:30",
+          "koniec": "17:15"
+        },
+        {
+          "data": "2026-12-17",
+          "poczatek": "13:30",
+          "koniec": "17:15"
+        },
+        {
+          "data": "2026-12-17",
+          "poczatek": "13:30",
+          "koniec": "17:15"
+        },
+        {
+          "data": "2026-12-17",
+          "poczatek": "13:30",
+          "koniec": "17:15"
+        },
+        {
+          "data": "2026-12-17",
+          "poczatek": "17:15",
+          "koniec": "18:45"
+        },
+        {
+          "data": "2026-12-17",
+          "poczatek": "17:15",
+          "koniec": "18:45"
+        },
+        {
+          "data": "2026-12-17",
+          "poczatek": "19:00",
+          "koniec": "20:30"
+        },
+        {
+          "data": "2026-12-18",
+          "poczatek": "08:45",
+          "koniec": "10:15"
+        },
+        {
+          "data": "2026-12-18",
+          "poczatek": "08:45",
+          "koniec": "10:15"
+        },
+        {
+          "data": "2026-12-18",
+          "poczatek": "08:45",
+          "koniec": "10:30"
+        },
+        {
+          "data": "2026-12-18",
+          "poczatek": "11:00",
+          "koniec": "14:45"
+        },
+        {
+          "data": "2026-12-18",
+          "poczatek": "11:00",
+          "koniec": "14:45"
+        },
+        {
+          "data": "2026-12-18",
+          "poczatek": "11:00",
+          "koniec": "14:45"
+        },
+        {
+          "data": "2026-12-18",
+          "poczatek": "15:00",
+          "koniec": "16:30"
+        }
+      ],
+      "error": null
+    },
+    {
+      "sala": "503",
+      "sala_id": "431",
+      "miejsca": 32,
+      "url": "https://usosweb.polsl.pl/kontroler.php?_action=katalog2/jednostki/pokazSale&sala_id=431&plan_format=html",
+      "days": [
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18"
+      ],
+      "events": [
+        {
+          "data": "2026-12-15",
+          "poczatek": "08:15",
+          "koniec": "09:45"
+        },
+        {
+          "data": "2026-12-15",
+          "poczatek": "11:00",
+          "koniec": "14:00"
+        },
+        {
+          "data": "2026-12-15",
+          "poczatek": "11:00",
+          "koniec": "14:00"
+        },
+        {
+          "data": "2026-12-15",
+          "poczatek": "11:00",
+          "koniec": "14:00"
+        },
+        {
+          "data": "2026-12-15",
+          "poczatek": "17:15",
+          "koniec": "18:45"
+        },
+        {
+          "data": "2026-12-16",
+          "poczatek": "08:00",
+          "koniec": "10:15"
+        },
+        {
+          "data": "2026-12-16",
+          "poczatek": "08:00",
+          "koniec": "10:15"
+        },
+        {
+          "data": "2026-12-16",
+          "poczatek": "10:15",
+          "koniec": "11:45"
+        },
+        {
+          "data": "2026-12-16",
+          "poczatek": "12:30",
+          "koniec": "14:45"
+        },
+        {
+          "data": "2026-12-16",
+          "poczatek": "12:30",
+          "koniec": "14:45"
+        },
+        {
+          "data": "2026-12-17",
+          "poczatek": "10:00",
+          "koniec": "14:30"
+        },
+        {
+          "data": "2026-12-17",
+          "poczatek": "11:45",
+          "koniec": "16:15"
+        },
+        {
+          "data": "2026-12-17",
+          "poczatek": "11:45",
+          "koniec": "16:15"
+        },
+        {
+          "data": "2026-12-17",
+          "poczatek": "11:45",
+          "koniec": "16:15"
+        },
+        {
+          "data": "2026-12-17",
+          "poczatek": "11:45",
+          "koniec": "16:15"
+        },
+        {
+          "data": "2026-12-17",
+          "poczatek": "15:15",
+          "koniec": "19:00"
+        },
+        {
+          "data": "2026-12-18",
+          "poczatek": "08:00",
+          "koniec": "10:15"
+        },
+        {
+          "data": "2026-12-18",
+          "poczatek": "08:00",
+          "koniec": "10:15"
+        },
+        {
+          "data": "2026-12-18",
+          "poczatek": "11:00",
+          "koniec": "14:45"
+        },
+        {
+          "data": "2026-12-18",
+          "poczatek": "11:00",
+          "koniec": "14:45"
+        },
+        {
+          "data": "2026-12-18",
+          "poczatek": "15:00",
+          "koniec": "16:30"
+        }
+      ],
+      "error": null
+    },
+    {
+      "sala": "506",
+      "sala_id": "432",
+      "miejsca": 48,
+      "url": "https://usosweb.polsl.pl/kontroler.php?_action=katalog2/jednostki/pokazSale&sala_id=432&plan_format=html",
+      "days": [
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18"
+      ],
+      "events": [
+        {
+          "data": "2026-12-15",
+          "poczatek": "10:15",
+          "koniec": "11:45"
+        },
+        {
+          "data": "2026-12-15",
+          "poczatek": "12:00",
+          "koniec": "13:30"
+        },
+        {
+          "data": "2026-12-15",
+          "poczatek": "13:30",
+          "koniec": "17:15"
+        },
+        {
+          "data": "2026-12-15",
+          "poczatek": "13:30",
+          "koniec": "17:15"
+        },
+        {
+          "data": "2026-12-15",
+          "poczatek": "17:15",
+          "koniec": "18:45"
+        },
+        {
+          "data": "2026-12-16",
+          "poczatek": "08:00",
+          "koniec": "08:45"
+        },
+        {
+          "data": "2026-12-16",
+          "poczatek": "08:15",
+          "koniec": "09:00"
+        },
+        {
+          "data": "2026-12-16",
+          "poczatek": "08:45",
+          "koniec": "13:15"
+        },
+        {
+          "data": "2026-12-16",
+          "poczatek": "09:00",
+          "koniec": "13:30"
+        },
+        {
+          "data": "2026-12-16",
+          "poczatek": "13:30",
+          "koniec": "17:15"
+        },
+        {
+          "data": "2026-12-16",
+          "poczatek": "13:30",
+          "koniec": "17:15"
+        },
+        {
+          "data": "2026-12-16",
+          "poczatek": "13:30",
+          "koniec": "17:15"
+        },
+        {
+          "data": "2026-12-16",
+          "poczatek": "17:30",
+          "koniec": "19:00"
+        },
+        {
+          "data": "2026-12-17",
+          "poczatek": "13:30",
+          "koniec": "17:15"
+        },
+        {
+          "data": "2026-12-17",
+          "poczatek": "13:30",
+          "koniec": "17:15"
+        },
+        {
+          "data": "2026-12-17",
+          "poczatek": "17:15",
+          "koniec": "18:45"
+        },
+        {
+          "data": "2026-12-18",
+          "poczatek": "09:00",
+          "koniec": "10:30"
+        },
+        {
+          "data": "2026-12-18",
+          "poczatek": "11:00",
+          "koniec": "14:45"
+        },
+        {
+          "data": "2026-12-18",
+          "poczatek": "11:00",
+          "koniec": "14:45"
+        },
+        {
+          "data": "2026-12-18",
+          "poczatek": "11:00",
+          "koniec": "14:45"
+        },
+        {
+          "data": "2026-12-18",
+          "poczatek": "15:00",
+          "koniec": "16:30"
+        }
+      ],
+      "error": null
+    },
+    {
+      "sala": "602",
+      "sala_id": "433",
+      "miejsca": 10,
+      "url": "https://usosweb.polsl.pl/kontroler.php?_action=katalog2/jednostki/pokazSale&sala_id=433&plan_format=html",
+      "days": [
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18"
+      ],
+      "events": [
+        {
+          "data": "2026-12-14",
+          "poczatek": "09:30",
+          "koniec": "18:30"
+        },
+        {
+          "data": "2026-12-15",
+          "poczatek": "08:30",
+          "koniec": "10:00"
+        },
+        {
+          "data": "2026-12-15",
+          "poczatek": "12:00",
+          "koniec": "13:30"
+        },
+        {
+          "data": "2026-12-15",
+          "poczatek": "13:30",
+          "koniec": "15:00"
+        },
+        {
+          "data": "2026-12-15",
+          "poczatek": "15:00",
+          "koniec": "16:30"
+        },
+        {
+          "data": "2026-12-15",
+          "poczatek": "16:45",
+          "koniec": "18:15"
+        },
+        {
+          "data": "2026-12-15",
+          "poczatek": "18:15",
+          "koniec": "19:45"
+        },
+        {
+          "data": "2026-12-16",
+          "poczatek": "08:30",
+          "koniec": "10:00"
+        },
+        {
+          "data": "2026-12-16",
+          "poczatek": "10:00",
+          "koniec": "11:30"
+        },
+        {
+          "data": "2026-12-16",
+          "poczatek": "13:30",
+          "koniec": "15:00"
+        },
+        {
+          "data": "2026-12-16",
+          "poczatek": "15:15",
+          "koniec": "16:45"
+        },
+        {
+          "data": "2026-12-16",
+          "poczatek": "17:00",
+          "koniec": "18:30"
+        },
+        {
+          "data": "2026-12-17",
+          "poczatek": "14:45",
+          "koniec": "17:45"
+        },
+        {
+          "data": "2026-12-17",
+          "poczatek": "14:45",
+          "koniec": "17:45"
+        },
+        {
+          "data": "2026-12-18",
+          "poczatek": "15:00",
+          "koniec": "16:30"
+        },
+        {
+          "data": "2026-12-18",
+          "poczatek": "16:30",
+          "koniec": "18:00"
+        },
+        {
+          "data": "2026-12-18",
+          "poczatek": "18:00",
+          "koniec": "19:30"
+        }
+      ],
+      "error": null
+    },
+    {
+      "sala": "603",
+      "sala_id": "434",
+      "miejsca": 16,
+      "url": "https://usosweb.polsl.pl/kontroler.php?_action=katalog2/jednostki/pokazSale&sala_id=434&plan_format=html",
+      "days": [
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18"
+      ],
+      "events": [],
+      "error": null
+    }
+  ]
+}
